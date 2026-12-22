@@ -1,6 +1,6 @@
 # Reproducibility archive — Hybrid CNN-LSTM VNF CPU forecasting (JINRPL Round 3)
 
-Local package prepared 2026-12-22 for reviewer comment R3-07. **Not yet published**: the public archive location is pending the author's decision. The manuscript therefore carries a clearly marked placeholder link.
+Public reproducibility archive prepared 2026-12-22 for reviewer comment R3-07, deposited at https://github.com/zukipristiantoro/hybrid-cnn-lstm-vnf-autoscaling.
 
 ## Contents
 
