@@ -1,0 +1,85 @@
+{
+  "pooled_training_mean_cpu": 52.05,
+  "baselines": {
+    "step30": {
+      "persistence_last_observed": {
+        "n": 5616,
+        "MAE": 16.02,
+        "RMSE": 20.88,
+        "R2": -0.18,
+        "bias": -0.41
+      },
+      "pooled_training_mean": {
+        "n": 5616,
+        "MAE": 28.46,
+        "RMSE": 31.99,
+        "R2": -1.768,
+        "bias": 25.57
+      },
+      "per_series_training_mean": {
+        "n": 5616,
+        "MAE": 28.96,
+        "RMSE": 32.99,
+        "R2": -1.944,
+        "bias": 25.57
+      },
+      "test_mean_reference": {
+        "n": 5616,
+        "MAE": 15.3,
+        "RMSE": 19.23,
+        "R2": 0.0,
+        "bias": -0.0
+      }
+    },
+    "step60": {
+      "persistence_last_observed": {
+        "n": 5616,
+        "MAE": 18.5,
+        "RMSE": 23.48,
+        "R2": -0.456,
+        "bias": -1.32
+      },
+      "pooled_training_mean": {
+        "n": 5616,
+        "MAE": 27.83,
+        "RMSE": 31.41,
+        "R2": -1.606,
+        "bias": 24.66
+      },
+      "per_series_training_mean": {
+        "n": 5616,
+        "MAE": 28.48,
+        "RMSE": 32.51,
+        "R2": -1.791,
+        "bias": 24.66
+      },
+      "test_mean_reference": {
+        "n": 5616,
+        "MAE": 15.52,
+        "RMSE": 19.46,
+        "R2": 0.0,
+        "bias": -0.0
+      }
+    }
+  },
+  "event_exploration": {
+    "step30": {
+      "definition": "actual demand CPU at t+step >85% vs hybrid forecast for t+step >75% (scale-out threshold), per window",
+      "TP": 16,
+      "FP": 41,
+      "FN": 65,
+      "TN": 5494,
+      "precision": 0.281,
+      "recall": 0.198
+    },
+    "step60": {
+      "definition": "actual demand CPU at t+step >85% vs hybrid forecast for t+step >75% (scale-out threshold), per window",
+      "TP": 0,
+      "FP": 24,
+      "FN": 82,
+      "TN": 5510,
+      "precision": 0.0,
+      "recall": 0.0
+    }
+  }
+}
