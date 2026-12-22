@@ -87,7 +87,7 @@ ax.plot(minutes, reac, color="#1f77b4", linewidth=1.2, label="Reactive System (p
 ax.plot(minutes, pred, color="#d62728", linewidth=1.2, label="Predictive System (per-instance CPU)")
 ax.axhline(75, color="#7f7f7f", linestyle=":", linewidth=1.0)
 ax.axhline(85, color="#d62728", linestyle=":", linewidth=1.0)
-ax.text(156, 87.5, "SLA threshold 85%", fontsize=8, color="#d62728", ha="right", va="bottom")
+ax.text(156, 87.5, "CPU threshold 85%", fontsize=8, color="#d62728", ha="right", va="bottom")
 ax.text(156, 71, "Scale-out threshold 75%", fontsize=8, color="#555555", ha="right", va="top")
 ax.set_xlabel("Time (minutes from simulation start)")
 ax.set_ylabel("CPU Usage (%)")

@@ -1,0 +1,79 @@
+{
+  "model": "Hybrid CNN-LSTM",
+  "seed": 42,
+  "best_epoch": 3,
+  "epochs_run": 13,
+  "best_val_mse_scaled": 0.04649383669183125,
+  "history_val_mse_lr": [
+    {
+      "epoch": 1,
+      "val_mse": 0.05225959709948964,
+      "lr": 0.001
+    },
+    {
+      "epoch": 2,
+      "val_mse": 0.06036060298142949,
+      "lr": 0.001
+    },
+    {
+      "epoch": 3,
+      "val_mse": 0.04649383669183125,
+      "lr": 0.001
+    },
+    {
+      "epoch": 4,
+      "val_mse": 0.047972177232262755,
+      "lr": 0.001
+    },
+    {
+      "epoch": 5,
+      "val_mse": 0.0597146154935883,
+      "lr": 0.001
+    },
+    {
+      "epoch": 6,
+      "val_mse": 0.05960724434876374,
+      "lr": 0.001
+    },
+    {
+      "epoch": 7,
+      "val_mse": 0.05757159058354858,
+      "lr": 0.001
+    },
+    {
+      "epoch": 8,
+      "val_mse": 0.06870595316941243,
+      "lr": 0.001
+    },
+    {
+      "epoch": 9,
+      "val_mse": 0.061465221592503734,
+      "lr": 0.0005
+    },
+    {
+      "epoch": 10,
+      "val_mse": 0.06875466264550842,
+      "lr": 0.0005
+    },
+    {
+      "epoch": 11,
+      "val_mse": 0.06293339012694835,
+      "lr": 0.0005
+    },
+    {
+      "epoch": 12,
+      "val_mse": 0.0671465744787132,
+      "lr": 0.0005
+    },
+    {
+      "epoch": 13,
+      "val_mse": 0.06973636842351354,
+      "lr": 0.0005
+    }
+  ],
+  "training_loss_recorded": false,
+  "checkpoint": "checkpoints/hybrid.pt",
+  "checkpoint_sha256": "4c50a72d46a80e493a794d192283f76a840d1675da0690ff543de8b218623966",
+  "selection": "early stopping patience 10 on validation MSE; epoch-3 checkpoint restored",
+  "configuration": "fixed configuration adopted as-is; no hyperparameter search on this dataset"
+}
