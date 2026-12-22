@@ -1,0 +1,93 @@
+{
+  "assumptions": "A1-A6, see autoscale_sim.py header.",
+  "pooled": {
+    "reactive": {
+      "sla_rate_pct": 0.12464387464387465,
+      "avg_latency_ms": 2.0552844338780094,
+      "packet_loss_pct": 0.01635249287749288,
+      "avg_cpu_pct": 24.954358084045584,
+      "scaling_actions_total": 14,
+      "overprov_pct": 64.97507122507122,
+      "n_series": 18,
+      "n_steps_total": 5616
+    },
+    "predictive": {
+      "sla_rate_pct": 0.747863247863248,
+      "avg_latency_ms": 2.126496372622719,
+      "packet_loss_pct": 0.01903532763532764,
+      "avg_cpu_pct": 25.588208689458693,
+      "scaling_actions_total": 2,
+      "overprov_pct": 64.56552706552706,
+      "n_series": 18,
+      "n_steps_total": 5616
+    }
+  },
+  "per_scenario": {
+    "Normal": {
+      "reactive": {
+        "sla_rate_pct": 0.0,
+        "avg_latency_ms": 1.9520455058720814,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 23.141866987179487,
+        "scaling_actions_total": 2,
+        "overprov_pct": 70.99358974358974,
+        "n_series": 6,
+        "n_steps_total": 1872
+      },
+      "predictive": {
+        "sla_rate_pct": 0.0,
+        "avg_latency_ms": 1.9556733558039252,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 23.21417735042735,
+        "scaling_actions_total": 0,
+        "overprov_pct": 70.83333333333333,
+        "n_series": 6,
+        "n_steps_total": 1872
+      }
+    },
+    "ScheduledSpike": {
+      "reactive": {
+        "sla_rate_pct": 0.053418803418803416,
+        "avg_latency_ms": 1.9238964059977415,
+        "packet_loss_pct": 0.01608803418803419,
+        "avg_cpu_pct": 21.450611645299144,
+        "scaling_actions_total": 4,
+        "overprov_pct": 70.83333333333333,
+        "n_series": 6,
+        "n_steps_total": 1872
+      },
+      "predictive": {
+        "sla_rate_pct": 0.053418803418803416,
+        "avg_latency_ms": 1.9583357637641663,
+        "packet_loss_pct": 0.01608803418803419,
+        "avg_cpu_pct": 22.000486111111112,
+        "scaling_actions_total": 0,
+        "overprov_pct": 70.1923076923077,
+        "n_series": 6,
+        "n_steps_total": 1872
+      }
+    },
+    "SuddenSpike": {
+      "reactive": {
+        "sla_rate_pct": 0.32051282051282054,
+        "avg_latency_ms": 2.289911389764204,
+        "packet_loss_pct": 0.016969444444444447,
+        "avg_cpu_pct": 30.270595619658124,
+        "scaling_actions_total": 8,
+        "overprov_pct": 53.098290598290596,
+        "n_series": 6,
+        "n_steps_total": 1872
+      },
+      "predictive": {
+        "sla_rate_pct": 2.1901709401709404,
+        "avg_latency_ms": 2.4654799983000637,
+        "packet_loss_pct": 0.025017948717948723,
+        "avg_cpu_pct": 31.54996260683761,
+        "scaling_actions_total": 2,
+        "overprov_pct": 52.67094017094018,
+        "n_series": 6,
+        "n_steps_total": 1872
+      }
+    }
+  }
+}

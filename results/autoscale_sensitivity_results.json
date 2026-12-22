@@ -1,0 +1,997 @@
+{
+  "base_params": {
+    "t_out": 75.0,
+    "t_in": 30.0,
+    "persist": 3,
+    "cooldown": 10,
+    "prov_delay": 10
+  },
+  "base_pooled": {
+    "reactive": {
+      "exceedance_pct": 0.12464387464387465,
+      "avg_latency_ms": 2.0552844338780094,
+      "packet_loss_pct": 0.01635249287749288,
+      "avg_cpu_pct": 24.954358084045584,
+      "actions_total": 14,
+      "overprov_pct": 64.97507122507122,
+      "max_instances": 2,
+      "n_series": 18
+    },
+    "predictive": {
+      "exceedance_pct": 0.747863247863248,
+      "avg_latency_ms": 2.126496372622719,
+      "packet_loss_pct": 0.01903532763532764,
+      "avg_cpu_pct": 25.588208689458693,
+      "actions_total": 2,
+      "overprov_pct": 64.56552706552706,
+      "max_instances": 2,
+      "n_series": 18
+    }
+  },
+  "per_series": [
+    {
+      "vnf": "Firewall",
+      "scenario": "Normal",
+      "replication": 1,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 2.359605409800071,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 33.39429487179488,
+        "actions": 0,
+        "overprov_pct": 46.47435897435898,
+        "max_instances": 1
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 2.359605409800071,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 33.39429487179488,
+        "actions": 0,
+        "overprov_pct": 46.47435897435898,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "Firewall",
+      "scenario": "Normal",
+      "replication": 2,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.7790394010275996,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 18.465576923076924,
+        "actions": 0,
+        "overprov_pct": 79.8076923076923,
+        "max_instances": 1
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.7790394010275996,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 18.465576923076924,
+        "actions": 0,
+        "overprov_pct": 79.8076923076923,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "Firewall",
+      "scenario": "Normal",
+      "replication": 3,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.9354969173648908,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 21.540528846153848,
+        "actions": 2,
+        "overprov_pct": 75.32051282051282,
+        "max_instances": 2
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.957264016955953,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 21.974391025641022,
+        "actions": 0,
+        "overprov_pct": 74.35897435897436,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "Firewall",
+      "scenario": "ScheduledSpike",
+      "replication": 1,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 2.0003289674196596,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 24.383333333333333,
+        "actions": 0,
+        "overprov_pct": 69.55128205128204,
+        "max_instances": 1
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 2.0003289674196596,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 24.383333333333333,
+        "actions": 0,
+        "overprov_pct": 69.55128205128204,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "Firewall",
+      "scenario": "ScheduledSpike",
+      "replication": 2,
+      "reactive": {
+        "exceedance_pct": 0.3205128205128205,
+        "avg_latency_ms": 2.2046182786062962,
+        "packet_loss_pct": 0.01652820512820513,
+        "avg_cpu_pct": 26.016858974358975,
+        "actions": 2,
+        "overprov_pct": 58.65384615384615,
+        "max_instances": 2
+      },
+      "predictive": {
+        "exceedance_pct": 0.3205128205128205,
+        "avg_latency_ms": 2.2852758309515666,
+        "packet_loss_pct": 0.01652820512820513,
+        "avg_cpu_pct": 27.22964743589744,
+        "actions": 0,
+        "overprov_pct": 57.05128205128205,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "Firewall",
+      "scenario": "ScheduledSpike",
+      "replication": 3,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.7961698353745164,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 18.51201923076923,
+        "actions": 0,
+        "overprov_pct": 75.96153846153845,
+        "max_instances": 1
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.7961698353745164,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 18.51201923076923,
+        "actions": 0,
+        "overprov_pct": 75.96153846153845,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "Firewall",
+      "scenario": "SuddenSpike",
+      "replication": 1,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.8773592287512166,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 19.193365384615387,
+        "actions": 2,
+        "overprov_pct": 75.32051282051282,
+        "max_instances": 2
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.887637504081974,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 19.437788461538464,
+        "actions": 0,
+        "overprov_pct": 74.35897435897436,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "Firewall",
+      "scenario": "SuddenSpike",
+      "replication": 2,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.9762141771216863,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 24.572756410256414,
+        "actions": 0,
+        "overprov_pct": 66.02564102564102,
+        "max_instances": 1
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.9762141771216863,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 24.572756410256414,
+        "actions": 0,
+        "overprov_pct": 66.02564102564102,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "Firewall",
+      "scenario": "SuddenSpike",
+      "replication": 3,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 2.0789900534459136,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 26.66919871794872,
+        "actions": 0,
+        "overprov_pct": 63.46153846153846,
+        "max_instances": 1
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 2.0789900534459136,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 26.66919871794872,
+        "actions": 0,
+        "overprov_pct": 63.46153846153846,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "LoadBalancer",
+      "scenario": "Normal",
+      "replication": 1,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.9047211077123358,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 22.86400641025641,
+        "actions": 0,
+        "overprov_pct": 76.92307692307693,
+        "max_instances": 1
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.9047211077123358,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 22.86400641025641,
+        "actions": 0,
+        "overprov_pct": 76.92307692307693,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "LoadBalancer",
+      "scenario": "Normal",
+      "replication": 2,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.7897248385246711,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 19.111185897435895,
+        "actions": 0,
+        "overprov_pct": 81.08974358974359,
+        "max_instances": 1
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.7897248385246711,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 19.111185897435895,
+        "actions": 0,
+        "overprov_pct": 81.08974358974359,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "LoadBalancer",
+      "scenario": "Normal",
+      "replication": 3,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.9436853608029208,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 23.475608974358977,
+        "actions": 0,
+        "overprov_pct": 66.34615384615384,
+        "max_instances": 1
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.9436853608029208,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 23.475608974358977,
+        "actions": 0,
+        "overprov_pct": 66.34615384615384,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "LoadBalancer",
+      "scenario": "ScheduledSpike",
+      "replication": 1,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.7621089818098432,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 17.52048076923077,
+        "actions": 0,
+        "overprov_pct": 77.88461538461539,
+        "max_instances": 1
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.7621089818098432,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 17.52048076923077,
+        "actions": 0,
+        "overprov_pct": 77.88461538461539,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "LoadBalancer",
+      "scenario": "ScheduledSpike",
+      "replication": 2,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.9077538915603178,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 20.91286858974359,
+        "actions": 2,
+        "overprov_pct": 73.71794871794873,
+        "max_instances": 2
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 2.0337324858135966,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 22.99932692307692,
+        "actions": 0,
+        "overprov_pct": 71.47435897435898,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "LoadBalancer",
+      "scenario": "ScheduledSpike",
+      "replication": 3,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.8723984812158163,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 21.358108974358977,
+        "actions": 0,
+        "overprov_pct": 69.23076923076923,
+        "max_instances": 1
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.8723984812158163,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 21.358108974358977,
+        "actions": 0,
+        "overprov_pct": 69.23076923076923,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "LoadBalancer",
+      "scenario": "SuddenSpike",
+      "replication": 1,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 2.2579662995704743,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 29.124423076923076,
+        "actions": 0,
+        "overprov_pct": 58.97435897435898,
+        "max_instances": 1
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 2.2579662995704743,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 29.124423076923076,
+        "actions": 0,
+        "overprov_pct": 58.97435897435898,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "LoadBalancer",
+      "scenario": "SuddenSpike",
+      "replication": 2,
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 2.562759522893898,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 37.10754807692308,
+        "actions": 2,
+        "overprov_pct": 38.141025641025635,
+        "max_instances": 2
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 2.661561847642902,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 38.871698717948725,
+        "actions": 0,
+        "overprov_pct": 36.858974358974365,
+        "max_instances": 1
+      }
+    },
+    {
+      "vnf": "LoadBalancer",
+      "scenario": "SuddenSpike",
+      "replication": 3,
+      "reactive": {
+        "exceedance_pct": 1.9230769230769231,
+        "avg_latency_ms": 2.9861790568020345,
+        "packet_loss_pct": 0.021816666666666668,
+        "avg_cpu_pct": 44.95628205128205,
+        "actions": 4,
+        "overprov_pct": 16.666666666666664,
+        "max_instances": 2
+      },
+      "predictive": {
+        "exceedance_pct": 13.141025641025642,
+        "avg_latency_ms": 3.9305101079374336,
+        "packet_loss_pct": 0.07010769230769232,
+        "avg_cpu_pct": 50.623910256410255,
+        "actions": 2,
+        "overprov_pct": 16.346153846153847,
+        "max_instances": 2
+      }
+    }
+  ],
+  "dispersion": {
+    "reactive": {
+      "exceedance_pct": {
+        "mean": 0.12464387464387465,
+        "sd": 0.45512141892749547,
+        "min": 0.0,
+        "max": 1.9230769230769231
+      },
+      "avg_latency_ms": {
+        "mean": 2.0552844338780094,
+        "sd": 0.31865432024128687,
+        "min": 1.7621089818098432,
+        "max": 2.9861790568020345
+      },
+      "packet_loss_pct": {
+        "mean": 0.01635249287749288,
+        "sd": 0.0013693297985484278,
+        "min": 0.016000000000000004,
+        "max": 0.021816666666666668
+      },
+      "avg_cpu_pct": {
+        "mean": 24.954358084045584,
+        "sd": 7.2542872720972325,
+        "min": 17.52048076923077,
+        "max": 44.95628205128205
+      },
+      "actions": {
+        "mean": 0.7777777777777778,
+        "sd": 1.2153699778283713,
+        "min": 0.0,
+        "max": 4.0
+      },
+      "overprov_pct": {
+        "mean": 64.97507122507122,
+        "sd": 16.656803829744938,
+        "min": 16.666666666666664,
+        "max": 81.08974358974359
+      }
+    },
+    "predictive": {
+      "exceedance_pct": {
+        "mean": 0.747863247863248,
+        "sd": 3.093844871307091,
+        "min": 0.0,
+        "max": 13.141025641025642
+      },
+      "avg_latency_ms": {
+        "mean": 2.126496372622719,
+        "sd": 0.5085075550070406,
+        "min": 1.7621089818098432,
+        "max": 3.9305101079374336
+      },
+      "packet_loss_pct": {
+        "mean": 0.01903532763532764,
+        "sd": 0.012746587820583159,
+        "min": 0.016000000000000004,
+        "max": 0.07010769230769232
+      },
+      "avg_cpu_pct": {
+        "mean": 25.588208689458693,
+        "sd": 8.325139589719251,
+        "min": 17.52048076923077,
+        "max": 50.623910256410255
+      },
+      "actions": {
+        "mean": 0.1111111111111111,
+        "sd": 0.4714045207910317,
+        "min": 0.0,
+        "max": 2.0
+      },
+      "overprov_pct": {
+        "mean": 64.56552706552706,
+        "sd": 16.743435499954124,
+        "min": 16.346153846153847,
+        "max": 81.08974358974359
+      }
+    }
+  },
+  "paired": {
+    "exceedance_pct": {
+      "mean_diff": 0.6232193732193733,
+      "sd_diff": 2.6440958698214923,
+      "se": 0.6232193732193734,
+      "t": 0.9999999999999998,
+      "p": 0.3313327620386789,
+      "ci95": [
+        -0.6916585688063758,
+        1.9380973152451224
+      ],
+      "n_series_favour_reactive": 1,
+      "n_series_favour_predictive": 0,
+      "n_series_tied": 17
+    },
+    "avg_latency_ms": {
+      "mean_diff": 0.07121193874470952,
+      "sd_diff": 0.22138577005216015,
+      "se": 0.05218112642069605,
+      "t": 1.364706813160428,
+      "p": 0.1901376937281065,
+      "ci95": [
+        -0.038880614646564615,
+        0.18130449213598365
+      ],
+      "n_series_favour_reactive": 6,
+      "n_series_favour_predictive": 0,
+      "n_series_tied": 12
+    },
+    "packet_loss_pct": {
+      "mean_diff": 0.0026828347578347583,
+      "sd_diff": 0.011382303900407561,
+      "se": 0.0026828347578347587,
+      "t": 0.9999999999999999,
+      "p": 0.3313327620386788,
+      "ci95": [
+        -0.002977451806997687,
+        0.008343121322667204
+      ],
+      "n_series_favour_reactive": 1,
+      "n_series_favour_predictive": 0,
+      "n_series_tied": 17
+    },
+    "avg_cpu_pct": {
+      "mean_diff": 0.6338506054131055,
+      "sd_diff": 1.415763805421543,
+      "se": 0.33369872912401494,
+      "t": 1.8994696416046069,
+      "p": 0.0746053602818283,
+      "ci95": [
+        -0.07019217159592117,
+        1.337893382422132
+      ],
+      "n_series_favour_reactive": 6,
+      "n_series_favour_predictive": 0,
+      "n_series_tied": 12
+    },
+    "actions": {
+      "mean_diff": -0.6666666666666666,
+      "sd_diff": 0.9701425001453319,
+      "se": 0.2286647801900118,
+      "t": -2.91547594742265,
+      "p": 0.009640967245002553,
+      "ci95": [
+        -1.1491071820133845,
+        -0.1842261513199488
+      ],
+      "n_series_favour_reactive": 0,
+      "n_series_favour_predictive": 6,
+      "n_series_tied": 12
+    },
+    "overprov_pct": {
+      "mean_diff": -0.4095441595441582,
+      "sd_diff": 0.6935979293520602,
+      "se": 0.16348259975392992,
+      "t": -2.505123849024876,
+      "p": 0.02270834605178868,
+      "ci95": [
+        -0.7544622952096884,
+        -0.06462602387862787
+      ],
+      "n_series_favour_reactive": 0,
+      "n_series_favour_predictive": 6,
+      "n_series_tied": 12
+    }
+  },
+  "by_vnf": {
+    "Firewall": {
+      "reactive": {
+        "exceedance_pct": 0.035612535612535606,
+        "avg_latency_ms": 2.000869140990206,
+        "packet_loss_pct": 0.016058689458689466,
+        "avg_cpu_pct": 23.638659188034193,
+        "actions_total": 6,
+        "overprov_pct": 67.84188034188033,
+        "max_instances": 2,
+        "n_series": 9
+      },
+      "predictive": {
+        "exceedance_pct": 0.035612535612535606,
+        "avg_latency_ms": 2.0133916884643264,
+        "packet_loss_pct": 0.016058689458689466,
+        "avg_cpu_pct": 23.848778490028494,
+        "actions_total": 0,
+        "overprov_pct": 67.45014245014245,
+        "max_instances": 1,
+        "n_series": 9
+      }
+    },
+    "LoadBalancer": {
+      "reactive": {
+        "exceedance_pct": 0.2136752136752137,
+        "avg_latency_ms": 2.1096997267658124,
+        "packet_loss_pct": 0.0166462962962963,
+        "avg_cpu_pct": 26.27005698005698,
+        "actions_total": 8,
+        "overprov_pct": 62.108262108262096,
+        "max_instances": 2,
+        "n_series": 9
+      },
+      "predictive": {
+        "exceedance_pct": 1.4601139601139603,
+        "avg_latency_ms": 2.2396010567811104,
+        "packet_loss_pct": 0.022011965811965815,
+        "avg_cpu_pct": 27.32763888888889,
+        "actions_total": 2,
+        "overprov_pct": 61.68091168091168,
+        "max_instances": 2,
+        "n_series": 9
+      }
+    }
+  },
+  "by_scenario": {
+    "Normal": {
+      "reactive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.9520455058720814,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 23.141866987179487,
+        "actions_total": 2,
+        "overprov_pct": 70.99358974358974,
+        "max_instances": 2,
+        "n_series": 6
+      },
+      "predictive": {
+        "exceedance_pct": 0.0,
+        "avg_latency_ms": 1.9556733558039252,
+        "packet_loss_pct": 0.016000000000000004,
+        "avg_cpu_pct": 23.21417735042735,
+        "actions_total": 0,
+        "overprov_pct": 70.83333333333333,
+        "max_instances": 1,
+        "n_series": 6
+      }
+    },
+    "ScheduledSpike": {
+      "reactive": {
+        "exceedance_pct": 0.053418803418803416,
+        "avg_latency_ms": 1.9238964059977415,
+        "packet_loss_pct": 0.01608803418803419,
+        "avg_cpu_pct": 21.450611645299144,
+        "actions_total": 4,
+        "overprov_pct": 70.83333333333333,
+        "max_instances": 2,
+        "n_series": 6
+      },
+      "predictive": {
+        "exceedance_pct": 0.053418803418803416,
+        "avg_latency_ms": 1.9583357637641663,
+        "packet_loss_pct": 0.01608803418803419,
+        "avg_cpu_pct": 22.000486111111112,
+        "actions_total": 0,
+        "overprov_pct": 70.1923076923077,
+        "max_instances": 1,
+        "n_series": 6
+      }
+    },
+    "SuddenSpike": {
+      "reactive": {
+        "exceedance_pct": 0.32051282051282054,
+        "avg_latency_ms": 2.289911389764204,
+        "packet_loss_pct": 0.016969444444444447,
+        "avg_cpu_pct": 30.270595619658124,
+        "actions_total": 8,
+        "overprov_pct": 53.098290598290596,
+        "max_instances": 2,
+        "n_series": 6
+      },
+      "predictive": {
+        "exceedance_pct": 2.1901709401709404,
+        "avg_latency_ms": 2.4654799983000637,
+        "packet_loss_pct": 0.025017948717948723,
+        "avg_cpu_pct": 31.54996260683761,
+        "actions_total": 2,
+        "overprov_pct": 52.67094017094018,
+        "max_instances": 2,
+        "n_series": 6
+      }
+    }
+  },
+  "grid": [
+    {
+      "config": "base: out 75 / in 30 / persist 3 / cooldown 5 min",
+      "params": {
+        "t_out": 75.0,
+        "t_in": 30.0,
+        "persist": 3,
+        "cooldown": 10,
+        "prov_delay": 10
+      },
+      "reactive": {
+        "exceedance_pct": 0.12464387464387465,
+        "avg_latency_ms": 2.0552844338780094,
+        "packet_loss_pct": 0.01635249287749288,
+        "avg_cpu_pct": 24.954358084045584,
+        "actions_total": 14,
+        "overprov_pct": 64.97507122507122,
+        "max_instances": 2,
+        "n_series": 18
+      },
+      "predictive": {
+        "exceedance_pct": 0.747863247863248,
+        "avg_latency_ms": 2.126496372622719,
+        "packet_loss_pct": 0.01903532763532764,
+        "avg_cpu_pct": 25.588208689458693,
+        "actions_total": 2,
+        "overprov_pct": 64.56552706552706,
+        "max_instances": 2,
+        "n_series": 18
+      }
+    },
+    {
+      "config": "out 65 / in 30 / persist 3 / cooldown 5 min",
+      "params": {
+        "t_out": 65.0,
+        "t_in": 30.0,
+        "persist": 3,
+        "cooldown": 10,
+        "prov_delay": 10
+      },
+      "reactive": {
+        "exceedance_pct": 0.035612535612535606,
+        "avg_latency_ms": 2.03356219017955,
+        "packet_loss_pct": 0.016077136752136754,
+        "avg_cpu_pct": 24.63150017806268,
+        "actions_total": 36,
+        "overprov_pct": 65.491452991453,
+        "max_instances": 2,
+        "n_series": 18
+      },
+      "predictive": {
+        "exceedance_pct": 0.14245014245014243,
+        "avg_latency_ms": 2.075774344767854,
+        "packet_loss_pct": 0.016435113960113965,
+        "avg_cpu_pct": 25.284533475783476,
+        "actions_total": 4,
+        "overprov_pct": 64.58333333333333,
+        "max_instances": 2,
+        "n_series": 18
+      }
+    },
+    {
+      "config": "out 85 / in 30 / persist 3 / cooldown 5 min",
+      "params": {
+        "t_out": 85.0,
+        "t_in": 30.0,
+        "persist": 3,
+        "cooldown": 10,
+        "prov_delay": 10
+      },
+      "reactive": {
+        "exceedance_pct": 0.2314814814814815,
+        "avg_latency_ms": 2.08009524470054,
+        "packet_loss_pct": 0.016848219373219377,
+        "avg_cpu_pct": 25.28385861823362,
+        "actions_total": 6,
+        "overprov_pct": 64.61894586894587,
+        "max_instances": 2,
+        "n_series": 18
+      },
+      "predictive": {
+        "exceedance_pct": 1.4601139601139603,
+        "avg_latency_ms": 2.19588955486993,
+        "packet_loss_pct": 0.02211666666666667,
+        "avg_cpu_pct": 26.071654202279205,
+        "actions_total": 0,
+        "overprov_pct": 64.40527065527066,
+        "max_instances": 1,
+        "n_series": 18
+      }
+    },
+    {
+      "config": "out 75 / in 20 / persist 3 / cooldown 5 min",
+      "params": {
+        "t_out": 75.0,
+        "t_in": 20.0,
+        "persist": 3,
+        "cooldown": 10,
+        "prov_delay": 10
+      },
+      "reactive": {
+        "exceedance_pct": 0.12464387464387465,
+        "avg_latency_ms": 2.0341943222288106,
+        "packet_loss_pct": 0.01635249287749288,
+        "avg_cpu_pct": 24.47591079059829,
+        "actions_total": 14,
+        "overprov_pct": 45.12108262108263,
+        "max_instances": 2,
+        "n_series": 18
+      },
+      "predictive": {
+        "exceedance_pct": 0.747863247863248,
+        "avg_latency_ms": 2.1171441944810736,
+        "packet_loss_pct": 0.01903532763532764,
+        "avg_cpu_pct": 25.36417735042735,
+        "actions_total": 2,
+        "overprov_pct": 44.97863247863248,
+        "max_instances": 2,
+        "n_series": 18
+      }
+    },
+    {
+      "config": "out 75 / in 40 / persist 3 / cooldown 5 min",
+      "params": {
+        "t_out": 75.0,
+        "t_in": 40.0,
+        "persist": 3,
+        "cooldown": 10,
+        "prov_delay": 10
+      },
+      "reactive": {
+        "exceedance_pct": 0.12464387464387465,
+        "avg_latency_ms": 2.077078783569993,
+        "packet_loss_pct": 0.01635249287749288,
+        "avg_cpu_pct": 25.30656517094017,
+        "actions_total": 14,
+        "overprov_pct": 78.84615384615385,
+        "max_instances": 2,
+        "n_series": 18
+      },
+      "predictive": {
+        "exceedance_pct": 1.0861823361823364,
+        "avg_latency_ms": 2.1627058027797954,
+        "packet_loss_pct": 0.02057286324786325,
+        "avg_cpu_pct": 25.86641470797721,
+        "actions_total": 4,
+        "overprov_pct": 78.50783475783476,
+        "max_instances": 2,
+        "n_series": 18
+      }
+    },
+    {
+      "config": "out 75 / in 30 / persist 1 / cooldown 5 min",
+      "params": {
+        "t_out": 75.0,
+        "t_in": 30.0,
+        "persist": 1,
+        "cooldown": 10,
+        "prov_delay": 10
+      },
+      "reactive": {
+        "exceedance_pct": 0.12464387464387465,
+        "avg_latency_ms": 2.074675742500451,
+        "packet_loss_pct": 0.01635249287749288,
+        "avg_cpu_pct": 25.290500356125357,
+        "actions_total": 14,
+        "overprov_pct": 64.52991452991454,
+        "max_instances": 2,
+        "n_series": 18
+      },
+      "predictive": {
+        "exceedance_pct": 0.747863247863248,
+        "avg_latency_ms": 2.1267539163831666,
+        "packet_loss_pct": 0.01903532763532764,
+        "avg_cpu_pct": 25.595549323361823,
+        "actions_total": 2,
+        "overprov_pct": 64.52991452991452,
+        "max_instances": 2,
+        "n_series": 18
+      }
+    },
+    {
+      "config": "out 75 / in 30 / persist 5 / cooldown 5 min",
+      "params": {
+        "t_out": 75.0,
+        "t_in": 30.0,
+        "persist": 5,
+        "cooldown": 10,
+        "prov_delay": 10
+      },
+      "reactive": {
+        "exceedance_pct": 0.12464387464387465,
+        "avg_latency_ms": 2.0534543556835008,
+        "packet_loss_pct": 0.01635249287749288,
+        "avg_cpu_pct": 24.90507211538462,
+        "actions_total": 14,
+        "overprov_pct": 65.17094017094017,
+        "max_instances": 2,
+        "n_series": 18
+      },
+      "predictive": {
+        "exceedance_pct": 0.747863247863248,
+        "avg_latency_ms": 2.1262397084807865,
+        "packet_loss_pct": 0.01903532763532764,
+        "avg_cpu_pct": 25.58091346153846,
+        "actions_total": 2,
+        "overprov_pct": 64.6011396011396,
+        "max_instances": 2,
+        "n_series": 18
+      }
+    },
+    {
+      "config": "out 75 / in 30 / persist 3 / cooldown 0 min",
+      "params": {
+        "t_out": 75.0,
+        "t_in": 30.0,
+        "persist": 3,
+        "cooldown": 0,
+        "prov_delay": 10
+      },
+      "reactive": {
+        "exceedance_pct": 0.12464387464387465,
+        "avg_latency_ms": 2.039947140105902,
+        "packet_loss_pct": 0.01635249287749288,
+        "avg_cpu_pct": 24.54453372803893,
+        "actions_total": 56,
+        "overprov_pct": 65.97222222222223,
+        "max_instances": 9,
+        "n_series": 18
+      },
+      "predictive": {
+        "exceedance_pct": 0.747863247863248,
+        "avg_latency_ms": 2.123963028171786,
+        "packet_loss_pct": 0.01903532763532764,
+        "avg_cpu_pct": 25.522923611111114,
+        "actions_total": 12,
+        "overprov_pct": 64.76139601139602,
+        "max_instances": 6,
+        "n_series": 18
+      }
+    },
+    {
+      "config": "out 75 / in 30 / persist 3 / cooldown 10 min",
+      "params": {
+        "t_out": 75.0,
+        "t_in": 30.0,
+        "persist": 3,
+        "cooldown": 20,
+        "prov_delay": 10
+      },
+      "reactive": {
+        "exceedance_pct": 0.12464387464387465,
+        "avg_latency_ms": 2.0524436732429656,
+        "packet_loss_pct": 0.01635249287749288,
+        "avg_cpu_pct": 24.874779202279207,
+        "actions_total": 14,
+        "overprov_pct": 65.27777777777777,
+        "max_instances": 2,
+        "n_series": 18
+      },
+      "predictive": {
+        "exceedance_pct": 0.747863247863248,
+        "avg_latency_ms": 2.126496372622719,
+        "packet_loss_pct": 0.01903532763532764,
+        "avg_cpu_pct": 25.588208689458693,
+        "actions_total": 2,
+        "overprov_pct": 64.56552706552706,
+        "max_instances": 2,
+        "n_series": 18
+      }
+    }
+  ]
+}

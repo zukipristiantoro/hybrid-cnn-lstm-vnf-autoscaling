@@ -1,0 +1,797 @@
+{
+  "protocol": {
+    "n_series": 18,
+    "train_windows": 34128,
+    "val_windows": 5616,
+    "test_windows": 5616,
+    "iqr_flagged_total": 11955,
+    "iqr_flagged_per_feature": {
+      "cpu_usage": 0,
+      "memory_usage": 273,
+      "network_rx_mbps": 102,
+      "network_tx_mbps": 197,
+      "disk_read_mbs": 2326,
+      "disk_write_mbs": 2290,
+      "packet_loss_pct": 5064,
+      "latency_ms": 1703
+    },
+    "iqr_would_replace_literal_rule_total": 341,
+    "iqr_would_replace_literal_rule_per_feature": {
+      "cpu_usage": 0,
+      "memory_usage": 0,
+      "network_rx_mbps": 0,
+      "network_tx_mbps": 0,
+      "disk_read_mbs": 21,
+      "disk_write_mbs": 19,
+      "packet_loss_pct": 298,
+      "latency_ms": 3
+    },
+    "iqr_replacements_applied": 0,
+    "iqr_note": "IQR procedure applied as diagnostic only. No points replaced: the synthetic generator injects no measurement artifacts; flagged points are genuine simulated signal (packet-loss tail, lognormal disk tails, latency saturation tail). Replacing them would distort the data and break consistency with Table 2, which was recomputed from the raw CSV.",
+    "scaler_min": [
+      4.0,
+      15.0,
+      2.0,
+      1.5,
+      0.87,
+      0.84,
+      0.0,
+      0.8
+    ],
+    "scaler_max": [
+      98.2,
+      82.7,
+      198.4,
+      187.6,
+      60.0,
+      45.0,
+      1.13,
+      28.4
+    ]
+  },
+  "timing_only": false,
+  "lstm": {
+    "best_val_mse_scaled": 0.0456483640371055,
+    "best_epoch": 4,
+    "epochs_run": 14,
+    "mean_epoch_s": 58.45086741447449,
+    "est_100_epochs_min": 97.41811235745747,
+    "total_time_s": 818.3138613700867,
+    "history": [
+      {
+        "epoch": 1,
+        "val_mse": 0.056718230947979495,
+        "lr": 0.001
+      },
+      {
+        "epoch": 2,
+        "val_mse": 0.05347080971313338,
+        "lr": 0.001
+      },
+      {
+        "epoch": 3,
+        "val_mse": 0.04762287513270677,
+        "lr": 0.001
+      },
+      {
+        "epoch": 4,
+        "val_mse": 0.0456483640371055,
+        "lr": 0.001
+      },
+      {
+        "epoch": 5,
+        "val_mse": 0.051193074368343736,
+        "lr": 0.001
+      },
+      {
+        "epoch": 6,
+        "val_mse": 0.05501899055266312,
+        "lr": 0.001
+      },
+      {
+        "epoch": 7,
+        "val_mse": 0.04834433178022037,
+        "lr": 0.001
+      },
+      {
+        "epoch": 8,
+        "val_mse": 0.06573165138053079,
+        "lr": 0.001
+      },
+      {
+        "epoch": 9,
+        "val_mse": 0.05775858688982803,
+        "lr": 0.001
+      },
+      {
+        "epoch": 10,
+        "val_mse": 0.05593136872066731,
+        "lr": 0.0005
+      },
+      {
+        "epoch": 11,
+        "val_mse": 0.05778387755665005,
+        "lr": 0.0005
+      },
+      {
+        "epoch": 12,
+        "val_mse": 0.0589109213433714,
+        "lr": 0.0005
+      },
+      {
+        "epoch": 13,
+        "val_mse": 0.06589768495824602,
+        "lr": 0.0005
+      },
+      {
+        "epoch": 14,
+        "val_mse": 0.06958767818419682,
+        "lr": 0.0005
+      }
+    ],
+    "metrics_step60": {
+      "MAE": 17.080142974853516,
+      "RMSE": 20.28788185119629,
+      "MAPE": 162.71656799316406,
+      "R2": -0.08703917631753,
+      "SMAPE": 64.10088348388672
+    },
+    "metrics_pooled": {
+      "MAE": 15.034553527832031,
+      "RMSE": 18.344745635986328,
+      "MAPE": 136.6478729248047,
+      "R2": 0.10110593173959537,
+      "SMAPE": 61.79190444946289
+    },
+    "rmse_by_horizon": {
+      "h1": 15.731252670288086,
+      "h10": 15.49595832824707,
+      "h30": 18.547697067260742,
+      "h60": 20.28788185119629
+    }
+  },
+  "cnn": {
+    "best_val_mse_scaled": 0.06079041325298809,
+    "best_epoch": 1,
+    "epochs_run": 11,
+    "mean_epoch_s": 30.135044249621306,
+    "est_100_epochs_min": 50.22507374936884,
+    "total_time_s": 331.5100464820862,
+    "history": [
+      {
+        "epoch": 1,
+        "val_mse": 0.06079041325298809,
+        "lr": 0.001
+      },
+      {
+        "epoch": 2,
+        "val_mse": 0.0608647778375536,
+        "lr": 0.001
+      },
+      {
+        "epoch": 3,
+        "val_mse": 0.07682683945041777,
+        "lr": 0.001
+      },
+      {
+        "epoch": 4,
+        "val_mse": 0.07704184405993872,
+        "lr": 0.001
+      },
+      {
+        "epoch": 5,
+        "val_mse": 0.07708878704795132,
+        "lr": 0.001
+      },
+      {
+        "epoch": 6,
+        "val_mse": 0.08603656614607895,
+        "lr": 0.001
+      },
+      {
+        "epoch": 7,
+        "val_mse": 0.08031375755017299,
+        "lr": 0.0005
+      },
+      {
+        "epoch": 8,
+        "val_mse": 0.09651470572775246,
+        "lr": 0.0005
+      },
+      {
+        "epoch": 9,
+        "val_mse": 0.07390361817346679,
+        "lr": 0.0005
+      },
+      {
+        "epoch": 10,
+        "val_mse": 0.08912884013095812,
+        "lr": 0.0005
+      },
+      {
+        "epoch": 11,
+        "val_mse": 0.07749466440956138,
+        "lr": 0.0005
+      }
+    ],
+    "metrics_step60": {
+      "MAE": 20.73810386657715,
+      "RMSE": 24.447181701660156,
+      "MAPE": 209.73727416992188,
+      "R2": -0.5784449250053081,
+      "SMAPE": 70.00641632080078
+    },
+    "metrics_pooled": {
+      "MAE": 17.917680740356445,
+      "RMSE": 21.51161003112793,
+      "MAPE": 184.51817321777344,
+      "R2": -0.23603564114476505,
+      "SMAPE": 66.60552215576172
+    },
+    "rmse_by_horizon": {
+      "h1": 11.961338996887207,
+      "h10": 17.15676498413086,
+      "h30": 23.05280876159668,
+      "h60": 24.447181701660156
+    }
+  },
+  "hybrid": {
+    "best_val_mse_scaled": 0.04649383669183125,
+    "best_epoch": 3,
+    "epochs_run": 13,
+    "mean_epoch_s": 68.20156110250034,
+    "est_100_epochs_min": 113.66926850416722,
+    "total_time_s": 886.7478432655334,
+    "history": [
+      {
+        "epoch": 1,
+        "val_mse": 0.05225959709948964,
+        "lr": 0.001
+      },
+      {
+        "epoch": 2,
+        "val_mse": 0.06036060298142949,
+        "lr": 0.001
+      },
+      {
+        "epoch": 3,
+        "val_mse": 0.04649383669183125,
+        "lr": 0.001
+      },
+      {
+        "epoch": 4,
+        "val_mse": 0.047972177232262755,
+        "lr": 0.001
+      },
+      {
+        "epoch": 5,
+        "val_mse": 0.0597146154935883,
+        "lr": 0.001
+      },
+      {
+        "epoch": 6,
+        "val_mse": 0.05960724434876374,
+        "lr": 0.001
+      },
+      {
+        "epoch": 7,
+        "val_mse": 0.05757159058354858,
+        "lr": 0.001
+      },
+      {
+        "epoch": 8,
+        "val_mse": 0.06870595316941243,
+        "lr": 0.001
+      },
+      {
+        "epoch": 9,
+        "val_mse": 0.061465221592503734,
+        "lr": 0.0005
+      },
+      {
+        "epoch": 10,
+        "val_mse": 0.06875466264550842,
+        "lr": 0.0005
+      },
+      {
+        "epoch": 11,
+        "val_mse": 0.06293339012694835,
+        "lr": 0.0005
+      },
+      {
+        "epoch": 12,
+        "val_mse": 0.0671465744787132,
+        "lr": 0.0005
+      },
+      {
+        "epoch": 13,
+        "val_mse": 0.06973636842351354,
+        "lr": 0.0005
+      }
+    ],
+    "metrics_step60": {
+      "MAE": 18.483196258544922,
+      "RMSE": 21.774154663085938,
+      "MAPE": 183.942626953125,
+      "R2": -0.2521444773814392,
+      "SMAPE": 66.56343841552734
+    },
+    "metrics_pooled": {
+      "MAE": 15.879059791564941,
+      "RMSE": 19.07367515563965,
+      "MAPE": 159.9587860107422,
+      "R2": 0.028251376786531224,
+      "SMAPE": 62.98665237426758
+    },
+    "rmse_by_horizon": {
+      "h1": 9.66724967956543,
+      "h10": 15.835539817810059,
+      "h30": 19.879985809326172,
+      "h60": 21.774154663085938
+    }
+  },
+  "ttest_hybrid_vs_lstm_step60": {
+    "t": 7.210654958532456,
+    "df": 5615,
+    "lag": 9,
+    "n": 5616,
+    "mean_diff": 1.4030535068267431,
+    "se": 0.19458059148517332,
+    "p": 6.304671228572662e-13,
+    "two_sided": true,
+    "alpha": 0.05
+  },
+  "ttest_hybrid_vs_cnn_step60": {
+    "t": -11.008709215944087,
+    "df": 5615,
+    "lag": 9,
+    "n": 5616,
+    "mean_diff": -2.2549070911190108,
+    "se": 0.20482938071006485,
+    "p": 6.681148059520067e-28,
+    "two_sided": true,
+    "alpha": 0.05
+  },
+  "ttest_hybrid_vs_lstm_pooled": {
+    "t": 21.082199482959364,
+    "df": 336959,
+    "lag": 24,
+    "n": 336960,
+    "mean_diff": 0.8445061238544506,
+    "se": 0.04005778071387004,
+    "p": 1.3423303092232959e-98,
+    "two_sided": true,
+    "alpha": 0.05
+  },
+  "ttest_hybrid_vs_cnn_pooled": {
+    "t": -57.80396043631113,
+    "df": 336959,
+    "lag": 24,
+    "n": 336960,
+    "mean_diff": -2.0386203899286186,
+    "se": 0.03526783242083883,
+    "p": 0.0,
+    "two_sided": true,
+    "alpha": 0.05
+  },
+  "wall_time_s": 2049.17387676239,
+  "baselines_test": {
+    "persistence": {
+      "step60": {
+        "MAE": 18.49544906616211,
+        "RMSE": 23.47863006591797,
+        "MAPE": 123.66975402832031,
+        "R2": -0.45585236994700784,
+        "SMAPE": 75.1356201171875
+      },
+      "pooled": {
+        "MAE": 14.932250022888184,
+        "RMSE": 19.96400260925293,
+        "MAPE": 100.21922302246094,
+        "R2": -0.06458521123071725,
+        "SMAPE": 62.66370391845703
+      }
+    },
+    "train_mean": {
+      "step60": {
+        "MAE": 28.932697296142578,
+        "RMSE": 32.53502655029297,
+        "MAPE": 288.9487609863281,
+        "R2": -1.795594113288788,
+        "SMAPE": 82.86632537841797
+      },
+      "pooled": {
+        "MAE": 29.555673599243164,
+        "RMSE": 33.10713195800781,
+        "MAPE": 307.94158935546875,
+        "R2": -1.9277118106539137,
+        "SMAPE": 85.34375762939453
+      }
+    },
+    "ridge_alpha10": {
+      "step60": {
+        "MAE": 19.786283493041992,
+        "RMSE": 23.147693634033203,
+        "MAPE": 198.95045471191406,
+        "R2": -0.41510042204133124,
+        "SMAPE": 68.88499450683594
+      },
+      "pooled": {
+        "MAE": 15.993597030639648,
+        "RMSE": 19.477968215942383,
+        "MAPE": 158.87681579589844,
+        "R2": -0.013380331976110549,
+        "SMAPE": 62.14887619018555
+      },
+      "h1_RMSE": 6.930699825286865
+    },
+    "per_horizon": {
+      "lstm": {
+        "1": {
+          "MAE": 11.75,
+          "RMSE": 15.73,
+          "R2": 0.342
+        },
+        "2": {
+          "MAE": 11.83,
+          "RMSE": 15.77,
+          "R2": 0.338
+        },
+        "5": {
+          "MAE": 11.74,
+          "RMSE": 15.19,
+          "R2": 0.384
+        },
+        "10": {
+          "MAE": 12.38,
+          "RMSE": 15.5,
+          "R2": 0.354
+        },
+        "20": {
+          "MAE": 14.24,
+          "RMSE": 17.25,
+          "R2": 0.191
+        },
+        "30": {
+          "MAE": 15.43,
+          "RMSE": 18.55,
+          "R2": 0.069
+        },
+        "45": {
+          "MAE": 16.84,
+          "RMSE": 20.06,
+          "R2": -0.062
+        },
+        "60": {
+          "MAE": 17.08,
+          "RMSE": 20.29,
+          "R2": -0.087
+        }
+      },
+      "cnn": {
+        "1": {
+          "MAE": 9.84,
+          "RMSE": 11.96,
+          "R2": 0.62
+        },
+        "2": {
+          "MAE": 10.74,
+          "RMSE": 12.94,
+          "R2": 0.554
+        },
+        "5": {
+          "MAE": 12.4,
+          "RMSE": 14.98,
+          "R2": 0.401
+        },
+        "10": {
+          "MAE": 14.24,
+          "RMSE": 17.16,
+          "R2": 0.208
+        },
+        "20": {
+          "MAE": 17.02,
+          "RMSE": 20.39,
+          "R2": -0.131
+        },
+        "30": {
+          "MAE": 19.67,
+          "RMSE": 23.05,
+          "R2": -0.437
+        },
+        "45": {
+          "MAE": 20.13,
+          "RMSE": 23.68,
+          "R2": -0.48
+        },
+        "60": {
+          "MAE": 20.74,
+          "RMSE": 24.45,
+          "R2": -0.578
+        }
+      },
+      "hybrid": {
+        "1": {
+          "MAE": 8.1,
+          "RMSE": 9.67,
+          "R2": 0.751
+        },
+        "2": {
+          "MAE": 9.03,
+          "RMSE": 10.77,
+          "R2": 0.691
+        },
+        "5": {
+          "MAE": 11.04,
+          "RMSE": 13.12,
+          "R2": 0.541
+        },
+        "10": {
+          "MAE": 13.28,
+          "RMSE": 15.84,
+          "R2": 0.326
+        },
+        "20": {
+          "MAE": 15.87,
+          "RMSE": 18.83,
+          "R2": 0.035
+        },
+        "30": {
+          "MAE": 16.83,
+          "RMSE": 19.88,
+          "R2": -0.069
+        },
+        "45": {
+          "MAE": 17.8,
+          "RMSE": 21.09,
+          "R2": -0.174
+        },
+        "60": {
+          "MAE": 18.48,
+          "RMSE": 21.77,
+          "R2": -0.252
+        }
+      },
+      "persistence": {
+        "1": {
+          "MAE": 5.01,
+          "RMSE": 6.9,
+          "R2": 0.873
+        },
+        "2": {
+          "MAE": 6.03,
+          "RMSE": 8.27,
+          "R2": 0.818
+        },
+        "5": {
+          "MAE": 8.41,
+          "RMSE": 11.39,
+          "R2": 0.654
+        },
+        "10": {
+          "MAE": 11.01,
+          "RMSE": 14.77,
+          "R2": 0.414
+        },
+        "20": {
+          "MAE": 14.05,
+          "RMSE": 18.69,
+          "R2": 0.05
+        },
+        "30": {
+          "MAE": 16.02,
+          "RMSE": 20.88,
+          "R2": -0.18
+        },
+        "45": {
+          "MAE": 17.84,
+          "RMSE": 23.03,
+          "R2": -0.4
+        },
+        "60": {
+          "MAE": 18.5,
+          "RMSE": 23.48,
+          "R2": -0.456
+        }
+      },
+      "train-mean": {
+        "1": {
+          "MAE": 30.07,
+          "RMSE": 33.57,
+          "R2": -1.996
+        },
+        "2": {
+          "MAE": 30.07,
+          "RMSE": 33.56,
+          "R2": -1.999
+        },
+        "5": {
+          "MAE": 30.02,
+          "RMSE": 33.52,
+          "R2": -1.998
+        },
+        "10": {
+          "MAE": 29.91,
+          "RMSE": 33.42,
+          "R2": -2.003
+        },
+        "20": {
+          "MAE": 29.7,
+          "RMSE": 33.24,
+          "R2": -2.006
+        },
+        "30": {
+          "MAE": 29.6,
+          "RMSE": 33.14,
+          "R2": -1.97
+        },
+        "45": {
+          "MAE": 29.36,
+          "RMSE": 32.94,
+          "R2": -1.864
+        },
+        "60": {
+          "MAE": 28.93,
+          "RMSE": 32.54,
+          "R2": -1.796
+        }
+      },
+      "ridge": {
+        "1": {
+          "MAE": 5.37,
+          "RMSE": 6.93,
+          "R2": 0.872
+        },
+        "2": {
+          "MAE": 6.55,
+          "RMSE": 8.33,
+          "R2": 0.815
+        },
+        "5": {
+          "MAE": 9.22,
+          "RMSE": 11.44,
+          "R2": 0.651
+        },
+        "10": {
+          "MAE": 11.95,
+          "RMSE": 14.65,
+          "R2": 0.423
+        },
+        "20": {
+          "MAE": 15.29,
+          "RMSE": 18.3,
+          "R2": 0.089
+        },
+        "30": {
+          "MAE": 17.17,
+          "RMSE": 20.37,
+          "R2": -0.122
+        },
+        "45": {
+          "MAE": 18.92,
+          "RMSE": 22.29,
+          "R2": -0.312
+        },
+        "60": {
+          "MAE": 19.79,
+          "RMSE": 23.15,
+          "R2": -0.415
+        }
+      }
+    },
+    "note": "Baselines computed on the IDENTICAL test windows as the neural models. Ridge is an independent sklearn implementation on flattened windows; its h1 RMSE (6.93) vs LSTM h1 (15.73) shows the data/windowing are correct and short-horizon structure is learnable -- the neural models under the paper protocol do not exploit it."
+  },
+  "deviations_from_doc": [
+    {
+      "item": "Baseline architectures not specified in the Doc",
+      "what": "LSTM-only mirrors the hybrid's LSTM stack + head (no CNN block); CNN-only mirrors the hybrid's CNN stack + head (flatten + same head).",
+      "why": "The Doc names the baselines but gives no layer details."
+    },
+    {
+      "item": "No 5-fold time-series CV re-run",
+      "what": "The Doc's stated best hyperparameters were used directly.",
+      "why": "In the paper the CV was for hyperparameter tuning only; re-running GridSearchCV x 5 folds x 3 models on CPU was out of scope."
+    },
+    {
+      "item": "Per-series split",
+      "what": "70/15/15 applied chronologically within each of the 18 series; windows formed within segments only.",
+      "why": "Preserves temporal order, no leakage across series or split boundaries; every split contains all VNF types and scenarios."
+    },
+    {
+      "item": "IQR outlier procedure: diagnostic only, 0 points replaced",
+      "what": "IQR bounds fitted on train; 11,955 points flagged, 341 would meet the literal replacement rule, 0 replaced.",
+      "why": "The synthetic generator injects no measurement artifacts (verified in the generator code); flagged points are genuine simulated signal (packet-loss tail, lognormal disk tails). Replacing them would distort the data and break consistency with Table 2 (recomputed from the raw CSV)."
+    },
+    {
+      "item": "ARIMA and GRU baselines not retrained",
+      "what": "Task scope: three models only (LSTM, CNN, Hybrid).",
+      "why": "Their Table 3 cells therefore still hold the old (unverifiable) values."
+    },
+    {
+      "item": "Table 4 (auto-scaling simulation) not recomputed",
+      "what": "SLA/latency/packet-loss/utilization/scaling-action figures not re-derived.",
+      "why": "The simulation design is not fully specified in the Doc; recomputing it would require additional assumptions."
+    },
+    {
+      "item": "Recursive multi-step strategy not re-evaluated",
+      "what": "Only the direct multi-step strategy (the paper's adopted design) was trained and evaluated.",
+      "why": "The recursive comparison (Doc section 4.4, RMSE 9.2% vs 6.9%) is a separate experiment, not part of this task."
+    },
+    {
+      "item": "PyTorch vs Keras implementation notes",
+      "what": "LSTM dropout applied as nn.Dropout(0.2) on each LSTM layer's inputs (Keras uses a per-timestep mask; here one mask per sequence). L2 (0.001) applied to the Dense(50) kernel only via a separate Adam parameter group.",
+      "why": "Standard PyTorch equivalent of the Doc's architecture; no change to layer sizes or connectivity."
+    },
+    {
+      "item": "Install route",
+      "what": "System pip is PEP-668 externally managed, so torch+sklearn were installed into a venv (retrain/venv) instead of system-wide.",
+      "why": "Avoids breaking Debian-managed system packages."
+    }
+  ],
+  "headline": {
+    "table3_step60": {
+      "lstm": {
+        "MAE": 17.080142974853516,
+        "RMSE": 20.28788185119629,
+        "MAPE": 162.71656799316406,
+        "R2": -0.08703917631753,
+        "SMAPE": 64.10088348388672
+      },
+      "cnn": {
+        "MAE": 20.73810386657715,
+        "RMSE": 24.447181701660156,
+        "MAPE": 209.73727416992188,
+        "R2": -0.5784449250053081,
+        "SMAPE": 70.00641632080078
+      },
+      "hybrid": {
+        "MAE": 18.483196258544922,
+        "RMSE": 21.774154663085938,
+        "MAPE": 183.942626953125,
+        "R2": -0.2521444773814392,
+        "SMAPE": 66.56343841552734
+      }
+    },
+    "table3_pooled": {
+      "lstm": {
+        "MAE": 15.034553527832031,
+        "RMSE": 18.344745635986328,
+        "MAPE": 136.6478729248047,
+        "R2": 0.10110593173959537,
+        "SMAPE": 61.79190444946289
+      },
+      "cnn": {
+        "MAE": 17.917680740356445,
+        "RMSE": 21.51161003112793,
+        "MAPE": 184.51817321777344,
+        "R2": -0.23603564114476505,
+        "SMAPE": 66.60552215576172
+      },
+      "hybrid": {
+        "MAE": 15.879059791564941,
+        "RMSE": 19.07367515563965,
+        "MAPE": 159.9587860107422,
+        "R2": 0.028251376786531224,
+        "SMAPE": 62.98665237426758
+      }
+    },
+    "old_table3_hybrid": {
+      "MAE": 4.85,
+      "RMSE": 6.91,
+      "MAPE": 11.3,
+      "R2": 0.941
+    },
+    "old_table3_lstm": {
+      "MAE": 7.13,
+      "RMSE": 9.84,
+      "MAPE": 16.8,
+      "R2": 0.878
+    },
+    "old_table3_cnn": {
+      "MAE": 8.21,
+      "RMSE": 11.05,
+      "MAPE": 19.4,
+      "R2": 0.835
+    }
+  }
+}
